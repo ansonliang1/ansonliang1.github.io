@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anson Liang Portfolio</title>
-<meta name="description" content="Mechanical engineering portfolio of Anson Liang, Illinois Institute of Technology: Formula SAE rear wing, whistling research, and design-build projects.">
+<meta name="description" content="Mechanical engineering portfolio of Anson Liang, Illinois Institute of Technology: Formula SAE rear wing, a bioinspired walking robot, whistling research, and design-build projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -176,9 +176,9 @@ ul { padding: 0; list-style: none; }
 }
 
 /* Project cards on the home view */
-.cards { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 40px clamp(20px, 3vw, 36px); }
-.card { grid-column: span 2; display: flex; flex-direction: column; gap: 8px; text-decoration: none; }
-.card:nth-child(-n+2) { grid-column: span 3; }
+.cards { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px clamp(20px, 3vw, 36px); }
+.card { grid-column: span 3; display: flex; flex-direction: column; gap: 8px; text-decoration: none; }
+.card:nth-child(-n+2) { grid-column: span 6; }
 .card .thumb { aspect-ratio: 16 / 10; margin-bottom: 8px; transition: border-color 0.15s; }
 .card h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(24px, 2.3vw, 30px); line-height: 1; text-transform: uppercase; text-wrap: balance; color: var(--display); }
 .card:nth-child(-n+2) h3 { font-size: clamp(26px, 3.1vw, 40px); }
@@ -207,6 +207,7 @@ ul { padding: 0; list-style: none; }
 .slot.pos-chair img { object-position: 50% 44%; }
 .slot.pos-treb img { object-position: 50% 62%; }
 .slot.pos-pedal img { object-position: 50% 40%; }
+.slot.pos-robot img { object-position: 50% 55%; }
 .slot.portrait.has-img { border-color: var(--ink); }
 .slot.portrait img { object-position: 50% 30%; }
 .gallery { margin-top: clamp(36px, 5vw, 56px); }
@@ -313,6 +314,9 @@ ul { padding: 0; list-style: none; }
 .foot a { text-decoration: none; }
 .foot a:hover { text-decoration: underline; }
 
+@media (max-width: 1100px) {
+  .card { grid-column: span 6; }
+}
 @media (max-width: 860px) {
   .hero { grid-template-columns: minmax(0, 1fr); align-items: start; }
   .project { grid-template-columns: minmax(0, 1fr); }
@@ -382,6 +386,7 @@ ul { padding: 0; list-style: none; }
         <summary>Projects</summary>
         <ul class="menu-list">
           <li><a href="#rear-wing">Rear wing ribs and spars</a></li>
+          <li><a href="#robot">Bioinspired cockroach robot</a></li>
           <li><a href="#whistling-research">Human whistling model</a></li>
           <li><a href="#chair">Sustainable chair</a></li>
           <li><a href="#trebuchet">Counterweight trebuchet</a></li>
@@ -413,7 +418,7 @@ ul { padding: 0; list-style: none; }
     <div class="section-head">
       <h2>Projects</h2>
       <span class="dim" aria-hidden="true"></span>
-      <span class="mono">5 projects</span>
+      <span class="mono">6 projects</span>
     </div>
 
     <div class="cards">
@@ -423,6 +428,13 @@ ul { padding: 0; list-style: none; }
         <h3>Rear wing ribs and spars</h3>
         <p>7075 aluminum wing structure, checked with static and buckling studies in SolidWorks.</p>
         <span class="card-foot"><span class="mono result">27 MPa peak · 505 MPa yield</span><span class="mono go">View project &rarr;</span></span>
+      </a>
+      <a class="card" href="#robot">
+        <figure class="slot thumb has-img pos-robot" data-thumb="robot"><img src="images/robot-photo.jpg" alt="The finished six-legged cockroach robot" loading="lazy"></figure>
+        <span class="mono eyebrow">Design for Innovation · Fall 2026</span>
+        <h3>Bioinspired cockroach robot</h3>
+        <p>Six-legged walker that copies a cockroach's tripod gait, all driven by one servo through a ratchet and gears.</p>
+        <span class="card-foot"><span class="mono result">1 servo · 6 legs · 17.7 mm margin</span><span class="mono go">View project &rarr;</span></span>
       </a>
       <a class="card" href="#whistling-research">
         <figure class="slot thumb has-img contain" data-thumb="whistling-research"><img src="images/whistle-cavity.png" alt="Render of the oral cavity model" loading="lazy"></figure>
@@ -552,7 +564,62 @@ ul { padding: 0; list-style: none; }
         </dl>
       </div>
     </article>
-      <nav class="pager" aria-label="More projects"><a class="prev" href="#projects"><span class="mono">Back to</span>All projects</a><a class="next" href="#whistling-research"><span class="mono">Next</span>Human whistling model</a></nav>
+      <nav class="pager" aria-label="More projects"><a class="prev" href="#projects"><span class="mono">Back to</span>All projects</a><a class="next" href="#robot"><span class="mono">Next</span>Bioinspired cockroach robot</a></nav>
+    </section>
+    <section class="page" data-route="robot" data-title="Bioinspired cockroach robot" hidden>
+      <a class="back mono" href="#projects">&larr; All projects</a>
+      <header class="page-head">
+        <p class="mono eyebrow">MMAE 232: Design for Innovation · Fall 2026</p>
+        <h2 class="ptitle" tabindex="-1">Bioinspired cockroach robot</h2>
+      </header>
+      <article class="project">
+      <div class="figs">
+        <figure class="fig main"><video controls muted loop playsinline preload="metadata" poster="images/robot-walk-poster.jpg" width="720" height="900" aria-label="Video of the robot walking across a wood floor"><source src="images/robot-walk.mp4" type="video/mp4"></video><figcaption><span class="tag">Fig. 2.1</span>The robot walking. One servo stroke drives all six legs at once.</figcaption></figure>
+        <figure class="fig"><button type="button" class="zoom" aria-label="Enlarge: The finished robot"><img src="images/robot-photo.jpg" alt="The finished robot" loading="lazy" width="1600" height="1200"></button><figcaption><span class="tag">Fig. 2.2</span>The finished robot</figcaption></figure>
+        <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Side-view free body diagram at touch-down, used to find the minimum servo torque"><img src="images/robot-fbd.png" alt="Side-view free body diagram at touch-down, used to find the minimum servo torque" loading="lazy" width="680" height="385"></button><figcaption><span class="tag">Fig. 2.3</span>Free body diagram at touch-down, the worst case for servo torque</figcaption></figure>
+      </div>
+      <div>
+        <p class="sum">A six-legged robot built to cover 10 m as fast as possible, with a single servo driving every leg. Six three-spoke wheel-legs, called whegs, copy a cockroach's alternating tripod gait, so the body always stands on a stable triangle of feet.</p>
+        <p class="sum">A ratchet and pawl turn the servo's back-and-forth stroke into one-way rotation, and a 3D-printed gear train drives all three axles, so the two tripods can't drift out of phase. This cockroach concept beat a bounding-hare design because it needs one actuator and doesn't depend on unpredictable foot grip.</p>
+        <p class="sum">A quasi-static model of the gait showed the center of mass stays inside the support polygon through the whole cycle, with a minimum stability margin of 17.7 mm. A free body diagram at touch-down set the minimum servo torque at 0.175 N&middot;m.</p>
+        <div class="results">
+          <div class="meter" role="img" aria-label="Minimum servo torque needed: 0.175 newton metres, against the final servo's 1.96 newton metre stall torque">
+            <div class="meter-head"><span class="name">Minimum servo torque needed</span><span class="val">0.175 N&middot;m</span></div>
+            <div class="track"><div class="fill" style="--v:7.44%"></div><div class="limit" style="--at:83.33%"></div></div>
+            <div class="scale"><span class="zero">0</span><span class="at" style="--at:83.33%">Stall 1.96 N&middot;m</span></div>
+            <p class="verdict"><b>Safety factor of about 11</b> with the final servo. The first servo gave only 2.3 and couldn't move the robot.</p>
+          </div>
+        </div>
+        <div class="outcome">
+          <p><b>Servo too weak</b>The HS-425BB couldn't move the robot at its rated 6 V, so it was replaced with a Feetech FT5320M.</p>
+          <p><b>Shaft snapped</b>The stronger servo broke the printed shaft between the ratchet and the 40-tooth gear. A 12 mm ABS jackshaft replaced it.</p>
+          <p><b>Gears skipped</b>The as-built shaft spacing was 37.4 mm instead of the designed 35 mm. A 20-tooth pinion sized for the real spacing fixed the mesh, changing the ratio from 2.5:1 to 2:1.</p>
+          <p><b>Drifting</b>With no steering, the robot veered. Re-indexing the legs, adding a foot pad on the drifting side and moving the battery low and central reduced it.</p>
+        </div>
+        <dl class="facts">
+          <dt>Result</dt><dd>10 m in 2 minutes, on a 5 m out-and-back course</dd>
+          <dt>Drive</dt><dd>One Feetech FT5320M servo, ratchet and pawl, 2:1 gear train</dd>
+          <dt>Gait</dt><dd>Alternating tripod, 120&deg; of leg rotation per cycle</dd>
+          <dt>Stability</dt><dd>17.7 mm minimum margin, center of mass inside every support polygon</dd>
+          <dt>Tools</dt><dd>Arduino, 3D printing, engineering drawings</dd>
+        </dl>
+        <div class="report">
+          <a class="btn solid" data-report="robot" href="reports/Anson_Liang_Bioinspired_Robot_Report.pdf" download>Download technical report (PDF)</a>
+          <span class="mono meta">22 pages &middot; 3.1 MB</span>
+          <span class="msg" role="status"></span>
+        </div>
+      </div>
+    </article>
+      <section class="gallery" aria-label="Figures">
+        <h3 class="mono">Figures from the report</h3>
+        <div class="gallery-grid">
+          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: The two concept sketches: cockroach whegs (left) and bounding hare (right)"><img src="images/robot-concepts.jpg" alt="The two concept sketches: cockroach whegs (left) and bounding hare (right)" loading="lazy" width="1909" height="700"></button><figcaption><span class="tag">Fig. 2.4</span>The two concept sketches: cockroach whegs (left) and bounding hare (right)</figcaption></figure>
+          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Gait plot and support polygons for each phase, with the center of mass marked in red"><img src="images/robot-gait.png" alt="Gait plot and support polygons for each phase, with the center of mass marked in red" loading="lazy" width="1545" height="775"></button><figcaption><span class="tag">Fig. 2.5</span>Gait plot and support polygons for each phase, with the center of mass marked in red</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded view and parts list"><img src="images/robot-exploded.png" alt="Exploded view and parts list" loading="lazy" width="1275" height="795"></button><figcaption><span class="tag">Fig. 2.6</span>Exploded view and parts list</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Assembly drawing"><img src="images/robot-assembly.png" alt="Assembly drawing" loading="lazy" width="1275" height="795"></button><figcaption><span class="tag">Fig. 2.7</span>Assembly drawing</figcaption></figure>
+        </div>
+      </section>
+      <nav class="pager" aria-label="More projects"><a class="prev" href="#rear-wing"><span class="mono">Previous</span>Rear wing ribs and spars</a><a class="next" href="#whistling-research"><span class="mono">Next</span>Human whistling model</a></nav>
     </section>
     <section class="page" data-route="whistling-research" data-title="Human whistling model" hidden>
       <a class="back mono" href="#projects">&larr; All projects</a>
@@ -562,9 +629,9 @@ ul { padding: 0; list-style: none; }
       </header>
       <article class="project">
       <div class="figs">
-        <figure class="fig main render"><button type="button" class="zoom" aria-label="Enlarge: Oral cavity model, rendered from the print file"><img src="images/whistle-cavity.png" alt="Oral cavity model, rendered from the print file" loading="lazy" width="1600" height="1200"></button><figcaption><span class="tag">Fig. 2.1</span>Oral cavity model, rendered from the print file</figcaption></figure>
-        <figure class="fig render"><button type="button" class="zoom" aria-label="Enlarge: Side profile: the cavity narrows to a throat, then flares open"><img src="images/whistle-profile.png" alt="Side profile: the cavity narrows to a throat, then flares open" loading="lazy" width="1200" height="900"></button><figcaption><span class="tag">Fig. 2.2</span>Side profile: the cavity narrows to a throat, then flares open</figcaption></figure>
-        <figure class="fig render"><button type="button" class="zoom" aria-label="Enlarge: Oval tube section, 30 mm wide and 40 mm long"><img src="images/whistle-oval.png" alt="Oval tube section, 30 mm wide and 40 mm long" loading="lazy" width="1200" height="900"></button><figcaption><span class="tag">Fig. 2.3</span>Oval tube section, 30 mm wide and 40 mm long</figcaption></figure>
+        <figure class="fig main render"><button type="button" class="zoom" aria-label="Enlarge: Oral cavity model, rendered from the print file"><img src="images/whistle-cavity.png" alt="Oral cavity model, rendered from the print file" loading="lazy" width="1600" height="1200"></button><figcaption><span class="tag">Fig. 3.1</span>Oral cavity model, rendered from the print file</figcaption></figure>
+        <figure class="fig render"><button type="button" class="zoom" aria-label="Enlarge: Side profile: the cavity narrows to a throat, then flares open"><img src="images/whistle-profile.png" alt="Side profile: the cavity narrows to a throat, then flares open" loading="lazy" width="1200" height="900"></button><figcaption><span class="tag">Fig. 3.2</span>Side profile: the cavity narrows to a throat, then flares open</figcaption></figure>
+        <figure class="fig render"><button type="button" class="zoom" aria-label="Enlarge: Oval tube section, 30 mm wide and 40 mm long"><img src="images/whistle-oval.png" alt="Oval tube section, 30 mm wide and 40 mm long" loading="lazy" width="1200" height="900"></button><figcaption><span class="tag">Fig. 3.3</span>Oval tube section, 30 mm wide and 40 mm long</figcaption></figure>
       </div>
       <div>
         <p class="sum">A fluid mechanics study of how people whistle. I modeled a human oral cavity and diaphragm in SolidWorks from a published study, then resin 3D-printed four cavity geometries and tested each at a constant flow rate.</p>
@@ -579,7 +646,7 @@ ul { padding: 0; list-style: none; }
         </dl>
       </div>
     </article>
-      <nav class="pager" aria-label="More projects"><a class="prev" href="#rear-wing"><span class="mono">Previous</span>Rear wing ribs and spars</a><a class="next" href="#chair"><span class="mono">Next</span>Sustainable chair</a></nav>
+      <nav class="pager" aria-label="More projects"><a class="prev" href="#robot"><span class="mono">Previous</span>Bioinspired cockroach robot</a><a class="next" href="#chair"><span class="mono">Next</span>Sustainable chair</a></nav>
     </section>
     <section class="page" data-route="chair" data-title="Sustainable chair" hidden>
       <a class="back mono" href="#projects">&larr; All projects</a>
@@ -589,9 +656,9 @@ ul { padding: 0; list-style: none; }
       </header>
       <article class="project">
       <div class="figs">
-        <figure class="fig main"><button type="button" class="zoom" aria-label="Enlarge: The assembled foam core chair"><img src="images/chair-photo.jpg" alt="The assembled foam core chair" loading="lazy" width="1200" height="1600"></button><figcaption><span class="tag">Fig. 3.1</span>The assembled foam core chair</figcaption></figure>
-        <figure class="fig sq"><button type="button" class="zoom" aria-label="Enlarge: First FEA run: stress point under the side arch"><img src="images/chair-fea-initial.jpg" alt="First FEA run: stress point under the side arch" loading="lazy" width="1200" height="1072"></button><figcaption><span class="tag">Fig. 3.2</span>First FEA run: stress point under the side arch</figcaption></figure>
-        <figure class="fig sq"><button type="button" class="zoom" aria-label="Enlarge: FEA after lowering the arch"><img src="images/chair-fea-revised.jpg" alt="FEA after lowering the arch" loading="lazy" width="936" height="958"></button><figcaption><span class="tag">Fig. 3.3</span>FEA after lowering the arch</figcaption></figure>
+        <figure class="fig main"><button type="button" class="zoom" aria-label="Enlarge: The assembled foam core chair"><img src="images/chair-photo.jpg" alt="The assembled foam core chair" loading="lazy" width="1200" height="1600"></button><figcaption><span class="tag">Fig. 4.1</span>The assembled foam core chair</figcaption></figure>
+        <figure class="fig sq"><button type="button" class="zoom" aria-label="Enlarge: First FEA run: stress point under the side arch"><img src="images/chair-fea-initial.jpg" alt="First FEA run: stress point under the side arch" loading="lazy" width="1200" height="1072"></button><figcaption><span class="tag">Fig. 4.2</span>First FEA run: stress point under the side arch</figcaption></figure>
+        <figure class="fig sq"><button type="button" class="zoom" aria-label="Enlarge: FEA after lowering the arch"><img src="images/chair-fea-revised.jpg" alt="FEA after lowering the arch" loading="lazy" width="936" height="958"></button><figcaption><span class="tag">Fig. 4.3</span>FEA after lowering the arch</figcaption></figure>
       </div>
       <div>
         <p class="sum">A foam core chair held together only by interlocking tabs and slots, with no fasteners or adhesives.</p>
@@ -619,10 +686,10 @@ ul { padding: 0; list-style: none; }
       <section class="gallery" aria-label="Figures">
         <h3 class="mono">Figures from the report</h3>
         <div class="gallery-grid">
-          <figure class="fig wide"><button type="button" class="zoom" aria-label="Enlarge: The three concept sketches compared in the Pugh chart"><img src="images/chair-sketches.jpg" alt="The three concept sketches compared in the Pugh chart" loading="lazy" width="1800" height="839"></button><figcaption><span class="tag">Fig. 3.4</span>The three concept sketches compared in the Pugh chart</figcaption></figure>
-          <figure class="fig wide"><button type="button" class="zoom" aria-label="Enlarge: Hand-drawn load paths for each concept, with stress concentrations circled"><img src="images/chair-loadpaths.jpg" alt="Hand-drawn load paths for each concept, with stress concentrations circled" loading="lazy" width="1800" height="360"></button><figcaption><span class="tag">Fig. 3.5</span>Hand-drawn load paths for each concept, with stress concentrations circled</figcaption></figure>
-          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded view and parts list"><img src="images/chair-exploded.png" alt="Exploded view and parts list" loading="lazy" width="1379" height="1094"></button><figcaption><span class="tag">Fig. 3.6</span>Exploded view and parts list</figcaption></figure>
-          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Assembly drawing with overall dimensions"><img src="images/chair-assembly.png" alt="Assembly drawing with overall dimensions" loading="lazy" width="1379" height="1094"></button><figcaption><span class="tag">Fig. 3.7</span>Assembly drawing with overall dimensions</figcaption></figure>
+          <figure class="fig wide"><button type="button" class="zoom" aria-label="Enlarge: The three concept sketches compared in the Pugh chart"><img src="images/chair-sketches.jpg" alt="The three concept sketches compared in the Pugh chart" loading="lazy" width="1800" height="839"></button><figcaption><span class="tag">Fig. 4.4</span>The three concept sketches compared in the Pugh chart</figcaption></figure>
+          <figure class="fig wide"><button type="button" class="zoom" aria-label="Enlarge: Hand-drawn load paths for each concept, with stress concentrations circled"><img src="images/chair-loadpaths.jpg" alt="Hand-drawn load paths for each concept, with stress concentrations circled" loading="lazy" width="1800" height="360"></button><figcaption><span class="tag">Fig. 4.5</span>Hand-drawn load paths for each concept, with stress concentrations circled</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded view and parts list"><img src="images/chair-exploded.png" alt="Exploded view and parts list" loading="lazy" width="1379" height="1094"></button><figcaption><span class="tag">Fig. 4.6</span>Exploded view and parts list</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Assembly drawing with overall dimensions"><img src="images/chair-assembly.png" alt="Assembly drawing with overall dimensions" loading="lazy" width="1379" height="1094"></button><figcaption><span class="tag">Fig. 4.7</span>Assembly drawing with overall dimensions</figcaption></figure>
         </div>
       </section>
       <nav class="pager" aria-label="More projects"><a class="prev" href="#whistling-research"><span class="mono">Previous</span>Human whistling model</a><a class="next" href="#trebuchet"><span class="mono">Next</span>Counterweight trebuchet</a></nav>
@@ -635,7 +702,7 @@ ul { padding: 0; list-style: none; }
       </header>
       <article class="project">
       <div class="figs">
-        <figure class="fig main"><button type="button" class="zoom" aria-label="Enlarge: The assembled trebuchet in the shop"><img src="images/treb-photo.jpg" alt="The assembled trebuchet in the shop" loading="lazy" width="1200" height="1600"></button><figcaption><span class="tag">Fig. 4.1</span>The assembled trebuchet in the shop</figcaption></figure>
+        <figure class="fig main"><button type="button" class="zoom" aria-label="Enlarge: The assembled trebuchet in the shop"><img src="images/treb-photo.jpg" alt="The assembled trebuchet in the shop" loading="lazy" width="1200" height="1600"></button><figcaption><span class="tag">Fig. 5.1</span>The assembled trebuchet in the shop</figcaption></figure>
       </div>
       <div>
         <p class="sum">A team project: a counterweight trebuchet built around a required 1/4" acrylic axle, with an Arduino-controlled servo trigger.</p>
@@ -671,12 +738,12 @@ ul { padding: 0; list-style: none; }
       <section class="gallery" aria-label="Figures">
         <h3 class="mono">Figures from the report</h3>
         <div class="gallery-grid">
-          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Simulated trajectory, and predicted range against arm ratio and sling length"><img src="images/treb-trajectory.png" alt="Simulated trajectory, and predicted range against arm ratio and sling length" loading="lazy" width="1600" height="643"></button><figcaption><span class="tag">Fig. 4.2</span>Simulated trajectory, and predicted range against arm ratio and sling length</figcaption></figure>
-          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Axle deflection and bending stress against support span, with the design span shaded"><img src="images/treb-axle.png" alt="Axle deflection and bending stress against support span, with the design span shaded" loading="lazy" width="1600" height="651"></button><figcaption><span class="tag">Fig. 4.3</span>Axle deflection and bending stress against support span, with the design span shaded</figcaption></figure>
-          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Peak pivot reaction force against long and short arm lengths"><img src="images/treb-pivot.png" alt="Peak pivot reaction force against long and short arm lengths" loading="lazy" width="1600" height="725"></button><figcaption><span class="tag">Fig. 4.4</span>Peak pivot reaction force against long and short arm lengths</figcaption></figure>
-          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Free body diagrams of the loaded arm and the servo trigger"><img src="images/treb-fbd.png" alt="Free body diagrams of the loaded arm and the servo trigger" loading="lazy" width="1192" height="827"></button><figcaption><span class="tag">Fig. 4.5</span>Free body diagrams of the loaded arm and the servo trigger</figcaption></figure>
-          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded view and parts list"><img src="images/treb-exploded.png" alt="Exploded view and parts list" loading="lazy" width="1391" height="902"></button><figcaption><span class="tag">Fig. 4.6</span>Exploded view and parts list</figcaption></figure>
-          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Assembly drawing"><img src="images/treb-assembly.png" alt="Assembly drawing" loading="lazy" width="1391" height="902"></button><figcaption><span class="tag">Fig. 4.7</span>Assembly drawing</figcaption></figure>
+          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Simulated trajectory, and predicted range against arm ratio and sling length"><img src="images/treb-trajectory.png" alt="Simulated trajectory, and predicted range against arm ratio and sling length" loading="lazy" width="1600" height="643"></button><figcaption><span class="tag">Fig. 5.2</span>Simulated trajectory, and predicted range against arm ratio and sling length</figcaption></figure>
+          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Axle deflection and bending stress against support span, with the design span shaded"><img src="images/treb-axle.png" alt="Axle deflection and bending stress against support span, with the design span shaded" loading="lazy" width="1600" height="651"></button><figcaption><span class="tag">Fig. 5.3</span>Axle deflection and bending stress against support span, with the design span shaded</figcaption></figure>
+          <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Peak pivot reaction force against long and short arm lengths"><img src="images/treb-pivot.png" alt="Peak pivot reaction force against long and short arm lengths" loading="lazy" width="1600" height="725"></button><figcaption><span class="tag">Fig. 5.4</span>Peak pivot reaction force against long and short arm lengths</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Free body diagrams of the loaded arm and the servo trigger"><img src="images/treb-fbd.png" alt="Free body diagrams of the loaded arm and the servo trigger" loading="lazy" width="1192" height="827"></button><figcaption><span class="tag">Fig. 5.5</span>Free body diagrams of the loaded arm and the servo trigger</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded view and parts list"><img src="images/treb-exploded.png" alt="Exploded view and parts list" loading="lazy" width="1391" height="902"></button><figcaption><span class="tag">Fig. 5.6</span>Exploded view and parts list</figcaption></figure>
+          <figure class="fig paper"><button type="button" class="zoom" aria-label="Enlarge: Assembly drawing"><img src="images/treb-assembly.png" alt="Assembly drawing" loading="lazy" width="1391" height="902"></button><figcaption><span class="tag">Fig. 5.7</span>Assembly drawing</figcaption></figure>
         </div>
       </section>
       <nav class="pager" aria-label="More projects"><a class="prev" href="#chair"><span class="mono">Previous</span>Sustainable chair</a><a class="next" href="#pedal-box"><span class="mono">Next</span>Pedal box machining</a></nav>
@@ -689,8 +756,8 @@ ul { padding: 0; list-style: none; }
       </header>
       <article class="project">
       <div class="figs">
-        <figure class="fig main"><button type="button" class="zoom" aria-label="Enlarge: The completed pedal box on the bench"><img src="images/pedal-photo.jpg" alt="The completed pedal box on the bench" loading="lazy" width="1200" height="1600"></button><figcaption><span class="tag">Fig. 5.1</span>The completed pedal box on the bench</figcaption></figure>
-        <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded CAD view of the pedal box assembly"><img src="images/pedal-exploded.png" alt="Exploded CAD view of the pedal box assembly" loading="lazy" width="1010" height="796"></button><figcaption><span class="tag">Fig. 5.2</span>Exploded CAD view of the pedal box assembly</figcaption></figure>
+        <figure class="fig main"><button type="button" class="zoom" aria-label="Enlarge: The completed pedal box on the bench"><img src="images/pedal-photo.jpg" alt="The completed pedal box on the bench" loading="lazy" width="1200" height="1600"></button><figcaption><span class="tag">Fig. 6.1</span>The completed pedal box on the bench</figcaption></figure>
+        <figure class="fig wide paper"><button type="button" class="zoom" aria-label="Enlarge: Exploded CAD view of the pedal box assembly"><img src="images/pedal-exploded.png" alt="Exploded CAD view of the pedal box assembly" loading="lazy" width="1010" height="796"></button><figcaption><span class="tag">Fig. 6.2</span>Exploded CAD view of the pedal box assembly</figcaption></figure>
       </div>
       <div>
         <p class="sum">I machined the car's aluminum pedal box on a manual mill. During fit-up I adjusted its mounting holes so the box lined up with the chassis.</p>
@@ -717,7 +784,7 @@ ul { padding: 0; list-style: none; }
   <p id="lightbox-cap"></p>
 </div>
 <script>
-/* Each project has its own address: #rear-wing, #whistling-research, #chair,
+/* Each project has its own address: #rear-wing, #robot, #whistling-research, #chair,
    #trebuchet, #pedal-box. Anything else shows the home view. */
 (function () {
   var pages = {};
@@ -801,6 +868,7 @@ ul { padding: 0; list-style: none; }
   var NAMES = {
     chair: 'Anson_Liang_Sustainable_Chair_Report.pdf',
     trebuchet: 'Anson_Liang_Trebuchet_Report.pdf',
+    robot: 'Anson_Liang_Bioinspired_Robot_Report.pdf',
     resume: 'Anson_Liang_Resume.pdf'
   };
   var saver = null;
