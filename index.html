@@ -299,6 +299,8 @@ ul { padding: 0; list-style: none; }
 .facts dt { font-family: var(--font-mono); font-size: 11px; letter-spacing: var(--track-mono); text-transform: uppercase; color: var(--muted); padding-top: 3px; }
 
 .outcome { margin-top: 24px; border-left: 2px solid var(--accent); padding: 2px 0 2px 16px; display: grid; gap: 8px; font-size: 15.5px; }
+.outcome-head { margin-top: 28px; font-weight: 500; color: var(--ink); }
+.outcome-head + .outcome { margin-top: 12px; }
 .outcome b { font-family: var(--font-mono); font-size: 11px; letter-spacing: var(--track-mono); text-transform: uppercase; font-weight: 500; color: var(--muted); display: block; }
 
 /* Skills */
@@ -604,6 +606,7 @@ ul { padding: 0; list-style: none; }
             <p class="verdict"><b>Safety factor of about 11</b> with the final servo. The first servo gave only 2.3 and couldn't move the robot.</p>
           </div>
         </div>
+        <h3 class="mono outcome-head">What broke and how I fixed it</h3>
         <div class="outcome">
           <p><b>Servo too weak</b>The HS-425BB couldn't move the robot at its rated 6 V, so it was replaced with a Feetech FT5320M.</p>
           <p><b>Shaft snapped</b>The stronger servo broke the printed shaft between the ratchet and the 40-tooth gear. A 12 mm ABS jackshaft replaced it.</p>
