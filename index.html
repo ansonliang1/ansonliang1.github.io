@@ -560,14 +560,6 @@ ul { padding: 0; list-style: none; }
         <p class="sum">I designed the internal structure of the team's rear wing, the ribs and spars, in 7075 aluminum, working with the rest of the aero subteam.</p>
         <p class="sum">I checked the design with a linear static study in SolidWorks Simulation, with 4500 N applied in total across the structure. The largest movement anywhere in the model was 0.049 mm. Peak stress was 27.4 MPa, far below the 505 MPa yield strength of the aluminum.</p>
         <p class="sum">A separate linear buckling study returned a first-mode load factor of 666.5 against the load applied in that study.</p>
-        <div class="results">
-          <div class="meter" role="img" aria-label="Peak von Mises stress: 27.4 megapascals, against a 505 megapascal yield strength">
-            <div class="meter-head"><span class="name">Peak von Mises stress under 4500 N</span><span class="val">27.4 MPa</span></div>
-            <div class="track"><div class="fill" style="--v:4.52%"></div><div class="limit" style="--at:83.33%"></div></div>
-            <div class="scale"><span class="zero">0</span><span class="at" style="--at:83.33%">Yield 505 MPa</span></div>
-            <p class="verdict"><b>Safety factor of about 18</b> on yield.</p>
-          </div>
-        </div>
         <dl class="facts">
           <dt>Load</dt><dd>4500 N total, linear static study</dd>
           <dt>Deflection</dt><dd>0.049 mm maximum</dd>
@@ -598,14 +590,6 @@ ul { padding: 0; list-style: none; }
         <p class="sum">A six-legged robot built to cover 10 m as fast as possible, with a single servo driving every leg. It was a group project, and I led the design and assembly. Six three-spoke wheel-legs, called whegs, copy a cockroach's alternating tripod gait, so the body always stands on a stable triangle of feet.</p>
         <p class="sum">A ratchet and pawl turn the servo's back-and-forth stroke into one-way rotation, and a 3D-printed gear train drives all three axles, so the two tripods can't drift out of phase. This cockroach concept beat a bounding-hare design because it needs one actuator and doesn't depend on unpredictable foot grip.</p>
         <p class="sum">A quasi-static model of the gait showed the center of mass stays inside the support polygon through the whole cycle, with a minimum stability margin of 17.7 mm. A free body diagram at touch-down set the minimum servo torque at 0.175 N&middot;m.</p>
-        <div class="results">
-          <div class="meter" role="img" aria-label="Minimum servo torque needed: 0.175 newton metres, against the final servo's 1.96 newton metre stall torque">
-            <div class="meter-head"><span class="name">Minimum servo torque needed</span><span class="val">0.175 N&middot;m</span></div>
-            <div class="track"><div class="fill" style="--v:7.44%"></div><div class="limit" style="--at:83.33%"></div></div>
-            <div class="scale"><span class="zero">0</span><span class="at" style="--at:83.33%">Stall 1.96 N&middot;m</span></div>
-            <p class="verdict"><b>Safety factor of about 11</b> with the final servo. The first servo gave only 2.3 and couldn't move the robot.</p>
-          </div>
-        </div>
         <h3 class="mono outcome-head">What broke and how I fixed it</h3>
         <div class="outcome">
           <p><b>Servo too weak</b>The HS-425BB couldn't move the robot at its rated 6 V, so it was replaced with a Feetech FT5320M.</p>
