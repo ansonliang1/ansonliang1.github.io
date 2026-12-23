@@ -471,7 +471,7 @@ ul { padding: 0; list-style: none; }
         <span class="mono eyebrow">Design for Innovation · Fall 2026</span>
         <h3>Counterweight trebuchet</h3>
         <p>Simulated in Python, checked in MATLAB, triggered by an Arduino servo.</p>
-        <span class="card-foot"><span class="mono result">18 m+ launch · 15 m target</span><span class="mono go">View project &rarr;</span></span>
+        <span class="card-foot"><span class="mono result">20 m launch · 15 m target</span><span class="mono go">View project &rarr;</span></span>
       </a>
       <a class="card" href="#pedal-box">
         <figure class="slot thumb has-img pos-pedal" data-thumb="pedal-box"><img src="images/pedal-photo.jpg" alt="The completed pedal box" loading="lazy"></figure>
@@ -513,7 +513,7 @@ ul { padding: 0; list-style: none; }
         <div class="role">
           <div class="role-top"><h4>Illinois Tech Esports</h4><span class="when">Sep 2025 to now</span></div>
           <p class="org">Treasurer · CS2 Game Lead</p>
-          <p class="what">Manage two teams, 10 players in all. Reached Division 1 playoffs in 2026 and placed 3rd at Division 2 Nationals in 2025.</p>
+          <p class="what">Manage two teams, 10 players in all. Placed 2nd in Division 1 playoffs in 2026, now ranked 6th in the nation (Dec 2026). Placed 3rd at Division 2 Nationals in 2025.</p>
         </div>
       </div>
       <div>
@@ -637,8 +637,9 @@ ul { padding: 0; list-style: none; }
       </div>
       <div>
         <p class="sum">A fluid mechanics study of how people whistle. I modeled a human oral cavity and diaphragm in SolidWorks from a published study, then resin 3D-printed four cavity geometries and tested each at a constant flow rate.</p>
+        <h3 class="mono outcome-head">What broke and how I fixed it</h3>
         <div class="outcome">
-          <p><b>Finding</b>The model was scaled too small for whistling to occur.</p>
+          <p><b>Scaled too small</b>After printing the first prototype, my research lead and I realized the model was too small for whistling to occur.</p>
           <p><b>Next step</b>A scaled-up iteration of the cavity.</p>
         </div>
         <dl class="facts">
@@ -708,13 +709,17 @@ ul { padding: 0; list-style: none; }
       </div>
       <div>
         <p class="sum">A team project: a counterweight trebuchet built around a required 1/4" acrylic axle, with an Arduino-controlled servo trigger.</p>
-        <p class="sum">We optimized the arm and sling dimensions with a Python simulation and checked axle stress and deflection in MATLAB. The first build missed the 4:1 arm ratio, so we rebuilt it with tighter control of the dimensions.</p>
+        <p class="sum">We optimized the arm and sling dimensions with a Python simulation and checked axle stress and deflection in MATLAB.</p>
+        <h3 class="mono outcome-head">What broke and how I fixed it</h3>
+        <div class="outcome">
+          <p><b>First build fell short</b>It launched only about 12 m. More research into why showed we had manufactured it wrong: the first build missed the 4:1 arm ratio. We rebuilt it with tighter control of the dimensions and it launched 20 m.</p>
+        </div>
         <div class="results">
-          <div class="meter" role="img" aria-label="Launch distance: past 18 metres, against a 15 metre target">
-            <div class="meter-head"><span class="name">Launch distance after the rebuild</span><span class="val">18 m+</span></div>
-            <div class="track"><div class="fill" style="--v:90%"></div><div class="limit" style="--at:75%"></div></div>
+          <div class="meter" role="img" aria-label="Launch distance: 20 metres, against a 15 metre target">
+            <div class="meter-head"><span class="name">Launch distance after the rebuild</span><span class="val">20 m</span></div>
+            <div class="track"><div class="fill" style="--v:100%"></div><div class="limit" style="--at:75%"></div></div>
             <div class="scale"><span class="zero">0</span><span class="at" style="--at:75%">Target 15 m</span></div>
-            <p class="verdict"><b>More than 3 m past the target.</b></p>
+            <p class="verdict"><b>5 m past the target,</b> up from 12 m before the rebuild.</p>
           </div>
                   <div class="meter" role="img" aria-label="Peak bending stress in the acrylic axle: 19.7 megapascals, against a 70 megapascal yield strength">
             <div class="meter-head"><span class="name">Peak bending stress in the acrylic axle</span><span class="val">19.7 MPa</span></div>
@@ -763,6 +768,10 @@ ul { padding: 0; list-style: none; }
       </div>
       <div>
         <p class="sum">I machined the car's aluminum pedal box on a manual mill. During fit-up I adjusted its mounting holes so the box lined up with the chassis.</p>
+        <h3 class="mono outcome-head">What broke and how I fixed it</h3>
+        <div class="outcome">
+          <p><b>Parts too tight</b>The central bushing and connectors were too tight to fit together by hand, so I drove them in with a mallet.</p>
+        </div>
         <dl class="facts">
           <dt>Material</dt><dd>Aluminum</dd>
           <dt>Process</dt><dd>Manual milling, fit-up and adjustment</dd>
